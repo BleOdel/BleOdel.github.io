@@ -1,0 +1,442 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Addressing Cyber Security Threats in VR: The PhD Story · Dr Blessing Odeleye</title>
+<meta name="description" content="My PhD told from start to finish: why VR headsets create a security blind spot, the attack and testbed I built, the intrusion detection system, the 48-participant study, and what comes next.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../styles.css">
+<noscript><style>/* Scroll-reveal is JS-driven; without JS the content must still be visible. */
+.reveal{opacity:1 !important; transform:none !important;}</style></noscript>
+</head>
+<body>
+
+<nav class="topbar">
+  <a class="mark" href="../index.html"><span class="dot"></span>DR BLESSING ODELEYE</a>
+  <button class="nav-toggle" data-nav-toggle aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle navigation">☰</button>
+  <div class="navlinks" id="primary-nav" data-nav-menu>
+    <a href="../index.html#work">Work</a>
+    <a href="../index.html#research">Research</a>
+    <a href="../index.html#about">About</a>
+    <a href="../index.html#contact">Contact</a>
+  </div>
+</nav>
+
+<main>
+<section class="project-hero">
+  <div class="page">
+    <a class="back-link" href="../index.html#work">&larr; All work</a>
+    <p class="eyebrow">Doctoral research &middot; The full story</p>
+    <h1>Addressing Cyber Security Threats in Virtual Reality</h1>
+    <p class="question">What happens when a cyberattack targets the person inside a headset, and can a system warn them in time?</p>
+    <p class="summary">This page tells my PhD from start to finish: why I started, what was already known, what I built and tested, what I found, and what I would do next. Each chapter links to a deeper page if you want the detail.</p>
+    <div class="project-meta">
+      <span><strong>Supervisors:</strong> Prof. Georgios Loukas, Dr Georgia Sakellari, Dr Ryan Heartfield</span>
+      <span><strong>Institution:</strong> University of Greenwich</span>
+      <span><strong>Reading time:</strong> about 8 minutes</span>
+    </div>
+
+    <div class="story-listen" id="listen">
+      <div class="story-listen-icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 14v-2a8 8 0 0 1 16 0v2"/><rect x="3" y="14" width="4" height="6" rx="1.5"/><rect x="17" y="14" width="4" height="6" rx="1.5"/></svg>
+      </div>
+      <div class="story-listen-body">
+        <p class="story-listen-title">Prefer to listen?</p>
+        <p class="story-listen-meta">AI-generated audio overview &middot; 9 minutes</p>
+        <audio controls preload="none">
+          <source src="../assets/audio/phd-story.mp3" type="audio/mpeg">
+          <a href="../assets/audio/phd-story.mp3">Download the episode (MP3)</a>
+        </audio>
+      </div>
+    </div>
+    <details class="story-transcript">
+      <summary>Read the transcript</summary>
+      <div class="story-transcript-body">
+        <p class="story-transcript-note">This overview was generated with Google NotebookLM from my thesis, using two AI voices, and checked against the thesis. Two short passages with inaccurate statements were removed.</p>
+        <p>When a hacker infiltrates your laptop, your antivirus usually flashes a giant, unmissable red warning, you know, right in the center of your screen.</p>
+        <p>Right, you see it immediately.</p>
+        <p>Exactly. But what happens when that same hacker attacks while you are completely immersed in a virtual reality headset?</p>
+        <p>Today, we are doing a deep dive into a comprehensive doctoral thesis. By a researcher we will refer to exclusively as Dr Blessing.</p>
+        <p>And his work is incredibly important right now for anyone in the digital space.</p>
+        <p>It really is. He explores a crucial blind spot in digital security.</p>
+        <p>Okay, let's unpack this. If you are an employer or a professional deploying VR in your organization, this deep dive is custom tailored for you.</p>
+        <p>Absolutely.</p>
+        <p>You need to understand how humans interact with security protocols while fully immersed.</p>
+        <p>Because knowledge is most valuable when it is applied. And what makes Dr Blessing's research so vital is that it moves beyond theory into a practical lab-based proof of concept.</p>
+        <p>Yeah, but to understand the solution, we first have to understand why VR is fundamentally different from a standard desktop environment.</p>
+        <p>Well, earlier VR security largely focused on preventative measures, right?</p>
+        <p>Right, like user authentication, preserving privacy, and doing risk assessments.</p>
+        <p>Exactly. But they operate on the assumption that you can keep the attacker out.</p>
+        <p>The problem is, when you put on a VR headset, you are visually and auditorily isolated.</p>
+        <p>Yeah, it hides the traditional signs of a cyber attack, like abnormal CPU spikes or suspicious network activity.</p>
+        <p>It's like driving a car with a piece of cardboard taped over the dashboard.</p>
+        <p>That is a great way to put it. You wouldn't see the warning lights.</p>
+        <p>Right. And since prevention is never 100% foolproof, what happens when an attacker slips past those initial defenses?</p>
+        <p>That is exactly where Dr Blessing's research comes in.</p>
+        <p>He introduces a crucial missing layer, which is reactive, real-time intrusion detection for VR.</p>
+        <p>But before you can build a detection system, you have to understand what you're looking for, right?</p>
+        <p>Yeah. So, Dr Blessing created a comprehensive taxonomy to map VR threats and find gaps in current defenses.</p>
+        <p>This was actually published in the journal <em>Computers &amp; Security</em>.</p>
+        <p>And it categorizes threats across four specific dimensions?</p>
+        <p>Yes, the exploit, the breach, the impact, and the intent.</p>
+        <p>Okay, so exploit is what is being attacked. Breach is the security property compromised.</p>
+        <p>Impact is how it affects the VR experience, and intent is the attacker's end goal.</p>
+        <p>Exactly. If we connect this to the bigger picture, having a structured taxonomy like this is essential for employers conducting accurate cyber risk assessments.</p>
+        <p>So, with the threats mapped out, he needed a way to test them.</p>
+        <p>Right, so he built a controlled, modular testbed using Unity, OpenXR, and the XR Interaction Toolkit.</p>
+        <p>And the flow of this testbed was very structured.</p>
+        <p>Users went through a sign-in process by typing their name on a virtual keyboard.</p>
+        <p>Yeah, then they entered a lobby populated with avatars, interacted with a testbed menu, went into the operational scenes, and then finally used a button to return to the lobby.</p>
+        <p>And their task was throwing cubes, right?</p>
+        <p>Yes, and their performance was rigorously scored by attempts, hits, and overall success rate.</p>
+        <p>Which mirrors a standard professional VR training module perfectly. It requires focus and hand-eye coordination.</p>
+        <p>Right, they'd be fully engaged.</p>
+        <p>Okay, so now we introduce the threat into this testbed, but I want to add a massive caveat here for you listening.</p>
+        <p>Oh, definitely. This is important.</p>
+        <p>This attack was a lab proof of concept. It operated under the assumption that an attacker already had access to the system.</p>
+        <p>Yeah, this does not prove that hackers can randomly make people ill at home or remotely.</p>
+        <p>Exactly, thank you.</p>
+        <p>Yeah.</p>
+        <p>So the malware was designed to load texture images into the GPU.</p>
+        <p>The file sizes ranged from 542 kilobytes to 3.13 megabytes.</p>
+        <p>The live study specifically utilized a 1.06 megabyte image.</p>
+        <p>Right. And this GPU overload caused late frames, which leads to visual judder and distortion.</p>
+        <p>Which can induce symptoms of VR sickness. The data is super clear here.</p>
+        <p>The mean frame duration rose from 14.59 milliseconds to 19.74 milliseconds.</p>
+        <p>And the standard deviation spiked massively from 3.83 milliseconds up to 63.83 milliseconds.</p>
+        <p>Yeah, that visual inconsistency is what causes the physical discomfort.</p>
+        <p>Hypothesis one, that the attack degrades performance, was statistically supported with a p-value of less than 0.001.</p>
+        <p>So the attack works.</p>
+        <p>But how does the system detect this invisible intruder in real time?</p>
+        <p>Well, the detection system used an unsupervised machine learning model.</p>
+        <p>Meaning it made no prior assumptions about the data's distribution, right?</p>
+        <p>Exactly.</p>
+        <p>It was trained purely on 580,065 normal examples.</p>
+        <p>Wow. That's a lot of baseline data.</p>
+        <p>Yeah. And it monitored just 5 out of 20 available telemetry signals.</p>
+        <p>It looked at frame duration, its maximum, and standard deviation, plus the head rotation interval and its maximum.</p>
+        <p>And it analyzed all of that within a three-second window?</p>
+        <p>Right.</p>
+        <p>But why use an Isolation Forest model specifically? Aren't there other standard models for this?</p>
+        <p>Well, the Isolation Forest beat three other models he tested.</p>
+        <p>It achieved an F1 score of 97.35% to 99.01% per attack.</p>
+        <p>That is incredibly high.</p>
+        <p>It is. In 810 offline points, it only had three false positives and 11 false negatives.</p>
+        <p>Compare that to the One-Class SVM model he tested, which had zero false positives, but it completely missed 97 attacks.</p>
+        <p>Right. It was way too rigid.</p>
+        <p>So offline, the Isolation Forest flagged attacks within zero to two seconds of onset.</p>
+        <p>But an algorithm is only half the battle. Security ultimately relies on human reaction.</p>
+        <p>Which is why a live study was conducted. It involved 48 participants, split into two groups of 24.</p>
+        <p>And they went through normal sessions, attack only sessions, and attack with warning sessions.</p>
+        <p>With very strict safeguards in place.</p>
+        <p>Oh, absolutely. They had ethics approval, rigorous medical screening, meaning no medical implants or history of seizures.</p>
+        <p>Informed consent, a COVID-19 check, and absolute freedom to stop at any time.</p>
+        <p>Plus a thorough debrief and fully anonymized data collection.</p>
+        <p>So before analyzing the warnings, they measured the physical impact using the virtual reality sickness questionnaire, or VRSQ.</p>
+        <p>Right. The VRSQ total score was 26.13.</p>
+        <p>Which was made up of oculomotor at 28.65 and disorientation at 23.61.</p>
+        <p>General discomfort was the highest reported symptom.</p>
+        <p>It remained moderate, averaging 1.10 on a zero to three scale.</p>
+        <p>And obviously, game performance noticeably dropped while under attack.</p>
+        <p>What's fascinating here is how physical comfort ties directly to operational efficiency.</p>
+        <p>Right. You can feel the attack degrading your workflow.</p>
+        <p>So the system worked. The attack was felt. But what happened when the warning appeared?</p>
+        <p>This is the most crucial takeaway.</p>
+        <p>By design, the warning was in the top right of the view and a sound played every third time it appeared.</p>
+        <p>And participants rated it as highly clear, 4.48 out of 5, and timely 4.29 out of 5.</p>
+        <p>In the live study, the warning appeared on average 25.98 seconds after the attack onset.</p>
+        <p>Just to clarify, that is a separate metric from the purely offline detection of zero to two seconds.</p>
+        <p>Exactly. So they saw the warning, but out of 48 participants, 29 completely ignored it. Only 19 acted on it.</p>
+        <p>But wait, really? Most people just ignored it.</p>
+        <p>Yes. Hypothesis two, which posited that warnings would change user behavior, was not supported.</p>
+        <p>The p-value was 0.376.</p>
+        <p>So what does this all mean? Why would someone ignore a clear security alert while experiencing discomfort?</p>
+        <p>Well, 12 participants cited being too engaged in their task, throwing the cubes, and nine cited knowing it was just an experiment.</p>
+        <p>Wow. So technical detection alone does not protect users who choose not to act.</p>
+        <p>That is the key finding of the thesis.</p>
+        <p>So where do we go from here? Dr Blessing's thesis lays out specific future work, right?</p>
+        <p>Yeah, it suggests designing more noticeable warnings, maybe placing them centrally, animating them, making them adaptive, or utilizing stronger sound and haptic feedback.</p>
+        <p>He also mentions properly briefing users on security protocols, incorporating eye and body tracking, and developing models that keep learning incrementally.</p>
+        <p>And exploring new attack types, too, like multi-user impersonation, along with conducting safer studies in general.</p>
+        <p>Of course, we should note the limitations of the current research.</p>
+        <p>It focused on one specific attack type and relied purely on system telemetry.</p>
+        <p>Right, and it utilized a Meta Quest 2 headset, which lacks eye tracking.</p>
+        <p>Still, the technology for detecting VR intrusions is becoming remarkably precise.</p>
+        <p>The human element, our tendency to prioritize the task over security warnings, remains the greatest challenge.</p>
+        <p>Scientists are not born but forged through perseverance and dedication.</p>
+      </div>
+    </details>
+  </div>
+</section>
+
+<section class="project-section">
+  <div class="page">
+    <nav class="story-contents" aria-label="Chapters">
+      <p class="eyebrow">In this story</p>
+      <ol>
+        <li><a href="#problem"><span class="n">01</span>A blind spot inside the headset</a></li>
+        <li><a href="#background"><span class="n">02</span>Security research kept attackers out</a></li>
+        <li><a href="#taxonomy"><span class="n">03</span>Mapping the threats to find the gap</a></li>
+        <li><a href="#testbed"><span class="n">04</span>Building the environment and the attack</a></li>
+        <li><a href="#detection"><span class="n">05</span>Teaching a model what normal looks like</a></li>
+        <li><a href="#people"><span class="n">06</span>Putting people in the loop</a></li>
+        <li><a href="#conclusions"><span class="n">07</span>What it means and what comes next</a></li>
+      </ol>
+    </nav>
+  </div>
+</section>
+
+<section class="project-section glance" id="at-a-glance" aria-labelledby="glance-title">
+  <div class="page">
+    <p class="chapter-kicker">The thesis at a glance</p>
+    <h2 id="glance-title">From blind spot to early warning</h2>
+
+    <div class="glance-grid">
+      <article class="glance-panel">
+        <p class="glance-step"><span>1</span>The threat landscape</p>
+        <ul class="glance-points">
+          <li><strong>USD 38bn</strong> estimated VR market by 2029, up from USD 15.9bn in 2024 (MarketsandMarkets)</li>
+          <li><strong>Hidden signs</strong> &mdash; the headset blocks the cues, such as high CPU use or network activity, that might reveal an attack</li>
+          <li><strong>Constant tracking</strong> &mdash; sensors follow the user&rsquo;s head, hands and body throughout a session</li>
+        </ul>
+      </article>
+
+      <article class="glance-panel">
+        <p class="glance-step"><span>2</span>Four ways to describe an attack</p>
+        <dl class="glance-dims">
+          <div><dt>Exploit</dt><dd>System parameters or human sensory stimuli</dd></div>
+          <div><dt>Breach</dt><dd>Confidentiality, integrity or availability</dd></div>
+          <div><dt>Impact</dt><dd>On interaction, immersion and presence</dd></div>
+          <div><dt>Intent</dt><dd>Physical (injury, discomfort) or non-physical (privacy breach, bullying, immersion quality)</dd></div>
+        </dl>
+      </article>
+    </div>
+
+    <article class="glance-panel glance-wide">
+      <p class="glance-step"><span>3</span>What the review found</p>
+      <div class="glance-tiles">
+        <div class="stat-tile">
+          <p class="stat-value">28%</p>
+          <p class="stat-label">of classified attacks exploit sensor tracking, the largest exploit category</p>
+        </div>
+        <div class="stat-tile">
+          <p class="stat-value">65%</p>
+          <p class="stat-label">of classified attacks intend a privacy breach</p>
+        </div>
+      </div>
+
+      <h3 class="glance-sub">Where published defences focused</h3>
+      <div class="seg-bar" role="img" aria-label="Published VR defences by type: authentication 59%, privacy preservation 25%, cyber risk assessment 14%, intrusion detection 2% (one study).">
+        <span class="seg s1" style="flex-basis:59%" tabindex="0" title="Authentication: 59%">59%</span>
+        <span class="seg s2" style="flex-basis:25%" tabindex="0" title="Privacy preservation: 25%">25%</span>
+        <span class="seg s3" style="flex-basis:14%" tabindex="0" title="Cyber risk assessment: 14%">14%</span>
+        <span class="seg s4" style="flex-basis:2%" tabindex="0" title="Intrusion detection: 2% (one study)"></span>
+      </div>
+      <ul class="seg-legend" aria-hidden="true">
+        <li><i class="s1"></i>Authentication</li>
+        <li><i class="s2"></i>Privacy preservation</li>
+        <li><i class="s3"></i>Cyber risk assessment</li>
+        <li><i class="s4"></i>Intrusion detection &middot; 2%, one study</li>
+      </ul>
+      <p class="glance-note">Detecting an attack while it is under way was the gap. The one intrusion-detection study was my own earlier work (Odeleye et al., 2021).</p>
+      <details class="glance-table">
+        <summary>View as a table</summary>
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead><tr><th scope="col">Defence type</th><th scope="col">Share of related publications</th></tr></thead>
+            <tbody>
+              <tr><td>Authentication</td><td>59%</td></tr>
+              <tr><td>Privacy preservation</td><td>25%</td></tr>
+              <tr><td>Cyber risk assessment</td><td>14%</td></tr>
+              <tr><td>Intrusion detection</td><td>2% (one study)</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </details>
+    </article>
+
+    <article class="glance-panel glance-wide">
+      <p class="glance-step"><span>4</span>The reactive answer</p>
+      <ol class="glance-flow">
+        <li>
+          <p class="flow-title">Attack</p>
+          <p>A GPU-based attack on frame rate, run in a modular Unity testbed on a Meta Quest&nbsp;2.</p>
+          <p class="flow-figs"><span>Mean frame time <strong>14.59 &rarr; 19.74&nbsp;ms</strong></span><span>Standard deviation <strong>3.83 &rarr; 63.83&nbsp;ms</strong></span></p>
+        </li>
+        <li>
+          <p class="flow-title">Detect</p>
+          <p>An Isolation Forest trained only on normal sessions, using five frame-time and head-rotation signals.</p>
+          <p class="flow-figs"><span>Pooled F1 <strong>98.11%</strong></span><span>Flagged in <strong>0&ndash;2&nbsp;s</strong> offline</span></p>
+        </li>
+        <li>
+          <p class="flow-title">Warn</p>
+          <p>A warning inside the headset, tested with 48 participants to see whether people act on it.</p>
+          <p class="flow-figs"><span>Clarity <strong>4.48 / 5</strong></span><span><strong>29 of 48</strong> ignored it</span></p>
+        </li>
+      </ol>
+    </article>
+
+    <p class="figure-note">Sources: thesis Figures 3.3 and 3.4 (classification of published VR attacks and defences), the frame-time results in Chapter 4, and the detection and user-study results in Chapter 5.</p>
+  </div>
+</section>
+
+<section class="project-section" id="problem">
+  <div class="page">
+    <p class="chapter-kicker">Chapter 1 &middot; Introduction</p>
+    <h2>A blind spot inside the headset</h2>
+    <p class="takeaway">A VR headset hides the very signs that would tell a user their system is under attack.</p>
+    <p>Virtual reality is moving well beyond games, into education, training, healthcare and therapy. MarketsandMarkets estimates the VR market will reach USD 38 billion by 2029, up from USD 15.9 billion in 2024. Security research has not kept pace: compared with the Internet of Things, cloud computing or 5G, VR had received little scrutiny.</p>
+    <p>The problem I kept returning to was visibility. On an ordinary computer, a user can often spot signs of trouble, such as unusual network activity, high CPU usage or an unfamiliar device plugged in. A head-mounted display takes all of that away. It fills the user&rsquo;s senses with the virtual world, so an attack can run without them seeing any sign of it.</p>
+    <p>That shaped the question behind the thesis. Most VR security work aims to stop attacks before they happen. I wanted to know what happens when prevention fails, and whether a system could detect an attack while the user is immersed and warn them in time to act. I set out two hypotheses: that an attack on frame rate would significantly degrade the VR system, and that a real-time, machine-learning-based warning would change how users behave.</p>
+    <figure class="paper-figure">
+      <img src="../assets/images/vr-environment-components.webp"
+           srcset="../assets/images/vr-environment-components-900.webp 900w,
+                   ../assets/images/vr-environment-components.webp 1800w"
+           sizes="(min-width:1280px) 1168px, 92vw"
+           alt="Diagram of a typical VR environment. A user in a real-world room wears a head-mounted display and holds controllers. Input devices feed a computer or VR engine containing the virtual world generator, GPU, CPU, RAM, network, database and USB ports. A rendering processor drives visual, haptic and audio renderers, whose output produces the virtual reality world."
+           width="1800" height="1331" loading="lazy" decoding="async">
+      <figcaption>The components of a typical VR environment. Every block is something an attacker can reach, and the headset also removes the user&rsquo;s view of the room around them.
+        <span class="src">Figure from Odeleye et al., <em>Computers &amp; Security</em> (2023).</span>
+      </figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="project-section" id="background">
+  <div class="page">
+    <p class="chapter-kicker">Chapter 2 &middot; Background</p>
+    <h2>Security research kept attackers out</h2>
+    <p class="takeaway">Existing defences concentrated on prevention. Almost nothing addressed what to do once an attack was under way.</p>
+    <p>I traced how VR developed and reviewed the published research on attacks against it and the defences proposed. The attacks were varied: inferring private information about users and their surroundings, moving the safety boundary that stops a user walking into a wall, cyberbullying, and inducing VR sickness.</p>
+    <p>The defences were much narrower. Almost all of them focused on authentication, privacy preservation and risk assessment, on the assumption that keeping unauthorised users out would solve most of the problem. Reactive measures, which watch a running system and respond when something goes wrong, had barely been explored. In VR, a reactive system would monitor live telemetry such as frame timing, GPU load and tracking data during a session, and alert the user as soon as it departs from normal.</p>
+  </div>
+</section>
+
+<section class="project-section" id="taxonomy">
+  <div class="page">
+    <p class="chapter-kicker">Chapter 3 &middot; Taxonomy of threats</p>
+    <h2>Mapping the threats to find the gap</h2>
+    <p class="takeaway">Classifying known VR attacks against the defences proposed for them showed where protection was missing.</p>
+    <p>To see the field as a whole, I built a taxonomy of VR security challenges. It describes any attack along four dimensions: what is exploited, which security property is breached, what the breach does to the VR experience, and what damage the attacker intends.</p>
+    <p>Mapping published attacks against published defences made the gap plain. Prevention was well covered, but there was almost no work on detecting an attack in progress. That gap set the direction for the rest of the thesis. The taxonomy was published in <em>Computers &amp; Security</em>.</p>
+    <p class="deep-link">Go deeper: <a href="taxonomy.html">VR Cybersecurity Taxonomy</a></p>
+  </div>
+</section>
+
+<section class="project-section" id="testbed">
+  <div class="page">
+    <p class="chapter-kicker">Chapter 4 &middot; A testbed for VR cyber security</p>
+    <h2>Building the environment and the attack</h2>
+    <p class="takeaway">To study an attack safely, I needed a VR world I controlled and an attack I could switch on and off.</p>
+    <p>The open-source testbeds I reviewed would have meant rebuilding core pieces such as avatars and multi-user support for every experiment, so I built a modular testbed in Unity using OpenXR and the XR Interaction Toolkit. A shared player rig, avatars, a lobby and separate experimental scenes meant each new experiment could reuse the core rather than start from scratch. I built the security warning into the player itself, so it could appear in any scene.</p>
+    <p>The attack, which I named a GPU-based attack, targets frame rate. VR depends on delivering frames on time. When they arrive late, the image judders and distorts, and the user can start to feel sick. Assuming an attacker already had access to the machine, malware loaded texture images into the GPU at four sizes, from 542&nbsp;KB to 3.13&nbsp;MB, to set the attack&rsquo;s intensity.</p>
+    <p>The attack worked. Frame durations rose significantly compared with normal sessions (Mann-Whitney U test, p&nbsp;&lt;&nbsp;0.001), producing the judder and distortion that lead to VR sickness. That supported the first hypothesis.</p>
+    <figure class="demo-video is-wide">
+      <video controls muted playsinline preload="metadata" poster="../assets/images/poster-phd-testbed-tour.jpg">
+        <source src="../assets/videos/phd-testbed-tour.mp4" type="video/mp4">
+        <p>Your browser can't play this clip. <a href="../assets/videos/phd-testbed-tour.mp4">Download the MP4</a>.</p>
+      </video>
+      <figcaption><strong>A tour of the testbed</strong>Signing in with a name typed on the virtual keyboard, the lobby, the testbed menu, TestBed One and the &ldquo;Go home&rdquo; button back to the lobby, then the two-user collaborative scene and multiplayer rooms. Participants used the sign-in, lobby and testbeds; the collaborative scene and multiplayer were built for future studies and were not evaluated in the thesis.</figcaption>
+    </figure>
+    <p class="deep-link">Go deeper: <a href="vr-security.html">Detecting Cybersecurity Threats in VR</a></p>
+  </div>
+</section>
+
+<section class="project-section" id="detection">
+  <div class="page">
+    <p class="chapter-kicker">Chapter 5 &middot; Detection</p>
+    <h2>Teaching a model what normal looks like</h2>
+    <p class="takeaway">A model trained only on normal sessions flagged the attack within seconds in offline tests.</p>
+    <p>Little was known about which telemetry signals reveal an attack in VR, so I used unsupervised anomaly detection, which learns what normal looks like and makes no assumptions about how the data is distributed. From 20 telemetry signals I selected five: frame duration, maximum frame duration, frame-duration standard deviation, head-rotation interval and maximum head-rotation interval. The model was trained on 580,065 normal examples.</p>
+    <p>I compared four models. Isolation Forest performed best, with a pooled F1 score of 98.11% and F1 scores of 97.35&ndash;99.01% across the four attack datasets. In offline tests it flagged the attack within 0&ndash;2 seconds of onset.</p>
+    <p>A fast model is only useful if its alerts reach the user. I connected it to the headset through a Python-to-Unity pipeline. The pipeline smoothed predictions over a short window to reduce false alarms, and sent only positive detections, because sending every prediction had delayed the warning. In the headset, the warning appeared when an alert arrived and cleared after 25 seconds without a new one.</p>
+    <p class="deep-link">Go deeper: <a href="intrusion-detection.html">Telemetry-Driven XR Intrusion Detection</a></p>
+  </div>
+</section>
+
+<section class="project-section" id="people">
+  <div class="page">
+    <p class="chapter-kicker">Chapter 5 &middot; User study</p>
+    <h2>Putting people in the loop</h2>
+    <p class="takeaway">Detecting the attack was the easier half. Getting immersed users to act on the warning was harder.</p>
+    <p>To test the second hypothesis, I ran a study with 48 participants. Each completed a normal session, an attack session without a warning and an attack session with the warning, while playing a cube-throwing game. Two groups of 24 experienced the attack conditions in opposite orders. I recorded system telemetry, VR sickness questionnaires, game performance and how participants responded to the warning. The study had ethical approval, participants were screened for medical risks, and every session ended with a debrief.</p>
+    <p>The attack had a measurable effect on people. Participants reported VR sickness symptoms, with a mean total VRSQ score of 26.13, and their game performance dropped in the attack and warning sessions compared with normal play.</p>
+    <p>The warning result was the surprise. In the live system, the warning appeared a mean of 25.98 seconds after the attack began, and participants rated it clear, at 4.48 out of 5. Yet 29 of the 48 ignored it, and statistically the warning did not change behaviour (chi-square test, p&nbsp;=&nbsp;0.376). The reasons participants gave point to immersion itself: 12 were focused on the game, and nine knew they were in an experiment. Both were significantly associated with ignoring the warning (p&nbsp;=&nbsp;0.001 and p&nbsp;=&nbsp;0.007).</p>
+    <p>So the second hypothesis was not supported. I think it is the most useful result in the thesis: detecting an attack does not protect a user who does not act on the warning, and in immersive environments that is a design problem as much as a detection problem.</p>
+    <p class="deep-link">Go deeper: <a href="human-impact.html">Cyber-Physical Impact of VR Attacks</a></p>
+  </div>
+</section>
+
+<section class="project-section" id="conclusions">
+  <div class="page">
+    <p class="chapter-kicker">Chapter 6 &middot; Conclusions</p>
+    <h2>What it means and what comes next</h2>
+    <p class="takeaway">Detecting attacks in VR is feasible. The open problem is designing warnings that people act on.</p>
+    <div class="table-wrap">
+      <table class="data-table">
+        <caption>Source: thesis Chapters 4&ndash;6.</caption>
+        <thead><tr><th scope="col">Hypothesis</th><th scope="col">Result</th><th scope="col">Evidence</th></tr></thead>
+        <tbody>
+          <tr><td>The GPU-based attack degrades the VR system by significantly increasing frame duration</td><td><span class="verdict yes">Supported</span></td><td>Mann-Whitney U, p&nbsp;&lt;&nbsp;0.001</td></tr>
+          <tr><td>A real-time warning prompts users to act</td><td><span class="verdict no">Not supported</span></td><td>Chi-square, p&nbsp;=&nbsp;0.376; 29 of 48 ignored it</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>The thesis contributes a new attack on VR user experience, a modular testbed, an Isolation Forest intrusion detection system, and a taxonomy of VR security challenges. In the literature the thesis reviewed, the detection system was the first implementation of a VR intrusion detection system against VR cyber attacks. Together they make the case that VR security has to move beyond prevention.</p>
+    <p>The work has clear limits. The warning sat in the top-right corner of the view, a deliberate choice to test whether it could draw attention, but a high-risk warning should probably sit directly in front of the user, even at some cost to immersion. The Meta Quest 2 offered no eye tracking, the model learned from system telemetry only, and the study covered a single type of attack. Some participants also felt mild effects into the next day, which argues for stricter follow-up after experiments like this.</p>
+    <p>The next steps follow from those limits:</p>
+    <ul class="story-list">
+      <li><strong>Warnings people notice:</strong> central placement, animation, sound or haptic feedback, and warnings that adapt to how engaged the user is.</li>
+      <li><strong>Prepared users:</strong> participants who had already experienced the attack responded to the warning faster, so a short briefing may help.</li>
+      <li><strong>Richer signals:</strong> eye and body tracking alongside system telemetry.</li>
+      <li><strong>Models that keep learning:</strong> incremental models that adapt to new data without retraining from scratch.</li>
+      <li><strong>New attack types:</strong> cyber-physical and cyber-psychological attacks, and attacks on multi-user sessions such as avatar impersonation.</li>
+      <li><strong>Safer studies:</strong> biosensors that monitor participants in real time during experiments.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="project-section">
+  <div class="page">
+    <h2>Go deeper</h2>
+    <div class="work-grid">
+      <a class="work-card" href="taxonomy.html">
+        <p class="kicker">Chapter 3</p>
+        <h3>VR Cybersecurity Taxonomy</h3>
+        <p>The four-dimension classification and the published paper.</p>
+      </a>
+      <a class="work-card" href="vr-security.html">
+        <p class="kicker">Chapter 4</p>
+        <h3>Detecting Cybersecurity Threats in VR</h3>
+        <p>The testbed, the attack and the thesis contributions.</p>
+      </a>
+      <a class="work-card" href="intrusion-detection.html">
+        <p class="kicker">Chapter 5</p>
+        <h3>Telemetry-Driven XR Intrusion Detection</h3>
+        <p>Model comparison, results by attack and the alert pipeline.</p>
+      </a>
+      <a class="work-card" href="human-impact.html">
+        <p class="kicker">Chapter 5</p>
+        <h3>Cyber-Physical Impact of VR Attacks</h3>
+        <p>The 48-participant study, VR sickness and warning responses.</p>
+      </a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="site-footer">
+  <span>&copy; 2026 Blessing Odeleye</span>
+  <div class="footer-links">
+    <a href="https://github.com/BleOdel" target="_blank" rel="noopener">GitHub</a>
+    <a href="https://www.linkedin.com/in/blessingodeleye" target="_blank" rel="noopener">LinkedIn</a>
+    <a href="mailto:blessingodeleye@gmail.com">Email</a>
+  </div>
+</footer>
+
+<script src="../script.js"></script>
+</body>
+</html>

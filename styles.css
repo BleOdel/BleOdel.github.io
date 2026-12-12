@@ -251,11 +251,31 @@ p.lede{
 .utility a{color:var(--muted); text-decoration:none; border-bottom:1px solid transparent;}
 .utility a:hover, .utility a:focus-visible{color:var(--text); border-bottom-color:var(--cyan);}
 
-.hero-mark{width:clamp(360px,46vw,680px); max-width:100%; min-width:0;}
+.hero-mark{position:relative; width:clamp(360px,46vw,680px); max-width:100%; min-width:0;}
 @media (max-width:900px){
   .hero-mark{width:100%; max-width:360px;}
 }
 .hero-mark img{width:100%;height:auto;display:block;}
+
+/* Keep the transparent corners of the rotating image inside the hero. */
+.hero-section{overflow:clip;}
+.galaxy{position:relative; transform-origin:50.3% 49.9%; pointer-events:none;}
+.galaxy canvas{position:absolute; inset:0; width:100%; height:100%; mix-blend-mode:screen;}
+.galaxy-toggle{
+  position:absolute; right:0; bottom:0; width:44px; height:44px;
+  color:var(--muted); background:transparent; cursor:pointer;
+  border:0; border-radius:50%; padding:0;
+}
+.galaxy-toggle::before{
+  content:""; display:block; margin:auto; width:5px; height:12px;
+  border-inline:3px solid currentColor;
+}
+.galaxy-toggle.paused::before{
+  width:0; height:0; border:7px solid transparent;
+  border-right:0; border-left:11px solid currentColor;
+}
+.galaxy-toggle:hover,.galaxy-toggle:focus-visible{color:var(--cyan); background:var(--surface);}
+.galaxy-toggle:focus-visible{outline:2px solid var(--cyan);}
 
 @media (prefers-reduced-motion:no-preference){
   .pulse-ring{animation:pulsering 3s ease-out infinite;}

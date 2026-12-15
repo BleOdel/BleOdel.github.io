@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="en-GB">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -7,25 +7,23 @@
 <meta name="description" content="A 48-participant doctoral study of GPU-based attacks in VR, measuring VR sickness and how users responded to an in-headset security warning.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;450;500;550;600;650;700;750;800&amp;family=IBM+Plex+Mono:wght@400;500;600&amp;family=Newsreader:ital,opsz,wght@0,60,400;1,60,400&amp;display=swap">
+<link rel="icon" type="image/svg+xml" href="../assets/images/mark.svg">
 <link rel="stylesheet" href="../styles.css">
-<noscript><style>/* Scroll-reveal is JS-driven; without JS the content must still be visible. */
-.reveal{opacity:1 !important; transform:none !important;}</style></noscript>
+<link rel="stylesheet" href="../projects.css">
+<noscript><style>@media(max-width:690px){.topbar{position:relative;flex-wrap:wrap}.topbar .nav-toggle{display:none}.topbar .navlinks{display:flex;width:100%;justify-content:space-between}}</style></noscript>
+<script src="../script.js" defer></script>
 </head>
-<body>
-
-<nav class="topbar">
-  <a class="mark" href="../index.html"><span class="dot"></span>DR BLESSING ODELEYE</a>
-  <button class="nav-toggle" data-nav-toggle aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle navigation">☰</button>
-  <div class="navlinks" id="primary-nav" data-nav-menu>
-    <a href="../index.html#work">Work</a>
-    <a href="../index.html#research">Research</a>
-    <a href="../index.html#about">About</a>
-    <a href="../index.html#contact">Contact</a>
-  </div>
+<body id="top" class="case">
+<a class="skip" href="#content">Skip to content</a>
+<nav class="topbar" aria-label="Main">
+  <a href="../index.html#top" class="mark"><b aria-hidden="true"><i></i><i></i><i></i></b>Dr Blessing Odeleye</a>
+  <button type="button" class="nav-toggle" aria-controls="primary-nav" aria-label="Toggle navigation" aria-expanded="false"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16"/><path d="M4 12h16"/><path d="M4 19h16"/></svg></button>
+  <div class="navlinks" id="primary-nav"><a href="../index.html#work">Work</a><a href="../index.html#research">Research</a><a href="../index.html#about">About</a><a href="../index.html#contact">Contact <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></div>
 </nav>
 
-<main>
+<main id="content">
+
 <section class="project-hero">
   <div class="page">
     <a class="back-link" href="../index.html#work">&larr; All work</a>
@@ -61,11 +59,11 @@
   <div class="page">
     <h2>Research methods</h2>
     <p>I combined system telemetry, questionnaires, behavioural timing, task-performance measures and thematic analysis. Forty-eight participants completed normal, attack-only and attack-with-warning conditions. Two groups of 24 experienced the attack conditions in opposite orders, so I could examine both system behaviour and users&rsquo; responses.</p>
-    <div class="story-strip reveal">
-      <span>Attack</span><span class="arrow">&rarr;</span>
-      <span>XR environment</span><span class="arrow">&rarr;</span>
-      <span>Telemetry</span><span class="arrow">&rarr;</span>
-      <span class="text-cyan">User warning</span>
+    <div class="story-strip">
+      <span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3"/><path d="M12 9v4"/><path d="M12 17h.01"/></svg>Attack</span><span class="arrow">&rarr;</span>
+      <span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="15" r="4"/><circle cx="18" cy="15" r="4"/><path d="M14 15a2 2 0 0 0-2-2 2 2 0 0 0-2 2"/><path d="M2.5 13 5 7c.7-1.3 1.4-2 3-2"/><path d="M21.5 13 19 7c-.7-1.3-1.5-2-3-2"/></svg>XR environment</span><span class="arrow">&rarr;</span>
+      <span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 12h-2.48a2 2 0 0 0-1.93 1.46l-2.35 8.36a.25.25 0 0 1-.48 0L9.24 2.18a.25.25 0 0 0-.48 0l-2.35 8.36A2 2 0 0 1 4.49 12H2"/></svg>Telemetry</span><span class="arrow">&rarr;</span>
+      <span class="text-cyan"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.268 21a2 2 0 0 0 3.464 0"/><path d="M22 8c0-2.3-.8-4.3-2-6"/><path d="M3.262 15.326A1 1 0 0 0 4 17h16a1 1 0 0 0 .74-1.673C19.41 13.956 18 12.499 18 8A6 6 0 0 0 6 8c0 4.499-1.411 5.956-2.738 7.326"/><path d="M4 2C2.8 3.7 2 5.7 2 8"/></svg>User warning</span>
     </div>
   </div>
 </section>
@@ -74,7 +72,7 @@
   <div class="page">
     <h2>User comfort</h2>
     <p>VRSQ scores following exposure to the GPU-based attack, across all 48 participants.</p>
-    <div class="table-wrap">
+    <div class="table-wrap" tabindex="0" role="region" aria-label="Table, scroll horizontally if needed">
       <table class="data-table">
         <caption>Source: thesis Table 5.10, p.&nbsp;171; N&nbsp;=&nbsp;48. These are questionnaire scores, not percentages of participants. VRSQ has no general severity baseline, so no severity bands are applied.</caption>
         <thead><tr><th scope="col">VRSQ measure</th><th scope="col" class="num">Mean score</th><th scope="col" class="num">Standard deviation</th></tr></thead>
@@ -100,7 +98,7 @@
   <div class="page">
     <h2>Detection time and warning time</h2>
     <p>These two measurements answer different questions and should not be read as one.</p>
-    <div class="table-wrap">
+    <div class="table-wrap" tabindex="0" role="region" aria-label="Table, scroll horizontally if needed">
       <table class="data-table">
         <caption>Sources: thesis p.&nbsp;152 and Table 5.2, p.&nbsp;154; pp.&nbsp;190&ndash;192 and Table 5.18. The offline figure is model detection, not end-to-end protection of the user.</caption>
         <thead><tr><th scope="col">Evaluation</th><th scope="col">What is measured</th><th scope="col">Result</th></tr></thead>
@@ -118,7 +116,7 @@
   <div class="page">
     <h2>What the warning responses revealed</h2>
     <p>Twenty-nine of 48 participants ignored the warning. Thematic analysis identified task engagement in 12 of those participants&rsquo; responses and the experimental context in nine. These findings suggest that detecting a threat and displaying a warning do not guarantee that an immersed user will act on it.</p>
-    <div class="table-wrap">
+    <div class="table-wrap" tabindex="0" role="region" aria-label="Table, scroll horizontally if needed">
       <table class="data-table">
         <caption>Study responses. Source: thesis Tables 5.14&ndash;5.16, pp.&nbsp;183&ndash;185. These describe responses inside the experiment, not predictions of behaviour outside it.</caption>
         <thead><tr><th scope="col">Response to the warning</th><th scope="col" class="num">Participants</th><th scope="col" class="num">Share</th></tr></thead>
@@ -148,6 +146,7 @@
 </main>
 
 <footer class="site-footer">
+  <a class="up" href="#top">Back to top <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 7-7 7 7"/><path d="M12 19V5"/></svg></a>
   <span>&copy; 2026 Blessing Odeleye</span>
   <div class="footer-links">
     <a href="https://github.com/BleOdel" target="_blank" rel="noopener">GitHub</a>
@@ -156,7 +155,5 @@
   </div>
 </footer>
 
-<script src="../script.js"></script>
 </body>
 </html>
-

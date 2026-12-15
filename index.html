@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="en-GB">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -7,90 +7,118 @@
 <meta name="description" content="I build systems, study how they fail, and engineer ways to make them safer.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=galaxy-1">
-<noscript><style>/* Scroll-reveal is JS-driven; without JS the content must still be visible. */
-.reveal{opacity:1 !important; transform:none !important;}</style></noscript>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;450;500;550;600;650;700;750;800&amp;family=IBM+Plex+Mono:wght@400;500;600&amp;family=Newsreader:ital,opsz,wght@0,60,400;1,60,400&amp;display=swap">
+<link rel="icon" type="image/svg+xml" href="assets/images/mark.svg">
+<link rel="stylesheet" href="styles.css">
+<noscript><style>@media(max-width:690px){.topbar{position:relative;flex-wrap:wrap}.topbar .nav-toggle{display:none}.topbar .navlinks{display:flex;width:100%;justify-content:space-between}}</style></noscript>
+<script src="script.js" defer></script>
 </head>
-<body>
-
-<nav class="topbar">
-  <a class="mark" href="#top"><span class="dot"></span>DR BLESSING ODELEYE</a>
-  <button class="nav-toggle" data-nav-toggle aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle navigation">☰</button>
-  <div class="navlinks" id="primary-nav" data-nav-menu>
-    <a href="#work">Work</a>
-    <a href="#research">Research</a>
-    <a href="#about">About</a>
-    <a href="#contact">Contact</a>
-  </div>
+<body id="top" class="home">
+<a class="skip" href="#content">Skip to content</a>
+<nav class="topbar" aria-label="Main">
+  <a href="#top" class="mark"><b aria-hidden="true"><i></i><i></i><i></i></b>Dr Blessing Odeleye</a>
+  <button type="button" class="nav-toggle" aria-controls="primary-nav" aria-label="Toggle navigation" aria-expanded="false"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16"/><path d="M4 12h16"/><path d="M4 19h16"/></svg></button>
+  <div class="navlinks" id="primary-nav"><a href="#work">Work</a><a href="#research">Research</a><a href="#about">About</a><a href="#contact">Contact <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></div>
 </nav>
 
-<main id="top">
-<section class="hero-section">
-  <div class="page">
-    <div class="hero">
-      <p class="eyebrow"><span class="name">DR&nbsp;BLESSING&nbsp;ODELEYE</span><span class="sep">&middot;</span> XR&nbsp;Software&nbsp;Engineer&nbsp;<span class="sep">&middot;</span> Applied&nbsp;Cybersecurity&nbsp;Researcher&nbsp;<span class="sep">&middot;</span> Technical&nbsp;Project&nbsp;Delivery</p>
+<main id="content">
 
-      <h1 class="statement">I build systems, study how they <em>fail</em>, and engineer ways to make them safer.</h1>
-
-      <div class="hero-mark">
-        <div class="galaxy" aria-hidden="true">
-          <img src="assets/images/hero-galaxy-core.webp" alt="" width="1000" height="994">
-          <canvas width="1000" height="994"></canvas>
-        </div>
-        <button class="galaxy-toggle" type="button" hidden aria-label="Pause galaxy animation"></button>
-      </div>
-
-      <p class="lede">I develop XR systems using Unity and C#, with experience in spatial interfaces, object interaction and shared immersive experiences. My doctoral research explores cybersecurity in virtual reality, combining telemetry-based detection with human-centred evaluation.</p>
-      <div class="ctas">
-        <a class="btn btn-primary" href="#work">Explore My Work
-          <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="#04121c" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+<section class="intro">
+<div class="hero">
+ <div class="bio">
+  <h1>XR engineering<br><em>&amp;</em> cybersecurity<span>.</span></h1>
+  <p class="statement">I build systems, study how they <em>fail</em>, and engineer ways to make them safer.</p>
+  <p class="spotlight" aria-live="polite">My PhD explored how machine learning can detect attacks in VR and how people respond to security warnings inside the headset.</p>
+  <div class="ctas">
+        <a class="cta primary" href="#work">Explore My Work
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
         </a>
-        <button class="btn btn-secondary" type="button" disabled>Download CV <span class="status-label">Coming soon</span></button>
+        <button class="cta secondary" type="button" disabled>Download CV <span class="status-label">Coming soon</span></a>
       </div>
       <div class="utility">
-        <a href="https://github.com/BleOdel" target="_blank" rel="noopener">GitHub</a>
-        <a href="https://www.linkedin.com/in/blessingodeleye" target="_blank" rel="noopener">LinkedIn</a>
-        <a href="#publications">Publications</a>
+        <a href="https://github.com/BleOdel" target="_blank" rel="noopener">GitHub <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a>
+        <a href="https://www.linkedin.com/in/blessingodeleye" target="_blank" rel="noopener">LinkedIn <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a>
+        <a href="#publications">Publications <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a>
       </div>
-    </div>
-  </div>
-  <ul class="evidence page">
-    <li><span class="num"><span class="accent">580,065</span></span><span class="label">Normal training examples</span></li>
-    <li><span class="num">5</span><span class="label">Selected telemetry features</span></li>
-    <li><span class="num is-long">97.35&ndash;99.01%</span><span class="label">F1 across four offline attack datasets</span></li>
-    <li><span class="num">0&ndash;2&nbsp;s</span><span class="label">Offline detection latency</span></li>
-    <li><span class="num">48</span><span class="label">Study participants</span></li>
-  </ul>
-  <p class="evidence-note page">Model figures are from offline evaluation on four GPU-attack datasets. In the separate 48-participant study, the warning appeared a mean of 25.98&nbsp;s after attack onset. <a href="projects/intrusion-detection.html#evaluation">View evaluation details</a>.</p>
+ </div>
+ <figure class="exhibit" aria-label="XR engineering and cybersecurity">
+   <div class="compare">
+     <div class="xr-layer"><div class="orange"></div><img draggable="false" alt="XR headset" width="684" height="542" src="assets/images/xr-headset.webp"></div>
+     <div class="security-layer">
+       <img draggable="false" alt="A blue shield enclosing a virtual room made of luminous points, with a teal signal across its floor" width="1100" height="1100" src="assets/images/room-shield.webp">
+       <svg class="telemetry" viewBox="0 0 1254 1254" aria-hidden="true">
+         <defs>
+           <linearGradient id="room-trace"><stop stop-color="#0edebf" stop-opacity="0"/><stop offset=".21" stop-color="#32f8d3"/><stop offset=".78" stop-color="#59ffdb"/><stop offset="1" stop-color="#00fce6" stop-opacity="0"/></linearGradient>
+           <radialGradient id="room-peak"><stop stop-color="#fff"/><stop offset=".15" stop-color="#bafff6"/><stop offset=".32" stop-color="#08ffd6" stop-opacity=".78"/><stop offset="1" stop-color="#00ffc2" stop-opacity="0"/></radialGradient>
+           <filter id="room-glow" x="-15%" y="-50%" width="130%" height="200%"><feGaussianBlur stdDeviation="8"/></filter>
+         </defs>
+         <g fill="none" stroke="url(#room-trace)" stroke-linecap="round" stroke-linejoin="round">
+           <path class="haze" stroke-width="14" opacity=".52" filter="url(#room-glow)"/>
+           <path class="trajectory" stroke-width="4.1"/>
+         </g>
+         <circle class="signal" r="29" fill="url(#room-peak)"/>
+       </svg>
+     </div>
+     <div class="divider"><span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m18 8 4 4-4 4"/><path d="M2 12h20"/><path d="m6 8-4 4 4 4"/></svg></span></div>
+     <input type="range" min="0" max="100" value="50" step="1" aria-label="Reveal XR engineering or cybersecurity">
+   </div>
+   <figcaption><button type="button" data-position="100">XR engineering</button><button type="button" data-position="50" aria-label="Show both fields"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 19H5c-1 0-2-1-2-2V7c0-1 1-2 2-2h3"/><path d="M16 5h3c1 0 2 1 2 2v10c0 1-1 2-2 2h-3"/><line x1="12" x2="12" y1="4" y2="20"/></svg></button><button type="button" data-position="0">Cybersecurity</button></figcaption>
+ </figure>
+</div>
+<div class="index">
+ <p class="eyebrow">Featured work</p>
+ <div class="chooser">
+  <a href="#work" data-jump="0"><span class="folio">XR development</span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg><span>Applied Mixed-Reality Platform Engineering</span></a>
+  <a href="#work" data-jump="1"><span class="folio">Machine learning · Security</span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg><span>Telemetry-Driven XR Intrusion Detection</span></a>
+  <a href="#work" data-jump="2"><span class="folio">AI tooling</span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg><span>AI Research Assistant</span></a>
+ </div>
+</div>
 </section>
-
 <section id="work">
   <div class="page">
-    <p class="eyebrow">Featured work</p>
+    <p class="eyebrow">Featured work<span class="switch">
+  <span class="count" aria-live="polite">01 / 03</span>
+  <button type="button" data-step="-1" aria-label="Previous project"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 19-7-7 7-7"/><path d="M19 12H5"/></svg></button>
+  <button type="button" data-step="1" aria-label="Next project"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></button>
+</span>
+</p>
     <h2 class="section-title">XR engineering, security research and AI tooling</h2>
     <p class="section-lede">Selected work showing how I investigate threats, build usable platforms, and make research workflows easier to verify.</p>
     <div class="work-grid">
-      <a class="work-card reveal" href="projects/gener8xr.html">
+      <a class="work-card" href="projects/gener8xr.html">
+        <span class="cover"><img loading="lazy" class="still" alt="" src="assets/images/poster-gener8xr-spatial-interface.jpg"></span>
+        <div>
         <p class="kicker">Innovate UK KTP &middot; Gener8XR</p>
         <h3>Applied Mixed-Reality Platform Engineering</h3>
         <p>Developed mixed-reality functionality in Unity and C#: spatial interfaces, object interaction, state persistence and co-located multiplayer.</p>
         <span class="card-link">Read case study &rarr;</span>
+      </div>
       </a>
-      <a class="work-card reveal" href="projects/intrusion-detection.html">
+      <a class="work-card" href="projects/intrusion-detection.html">
+        <span class="cover"><img loading="lazy" class="still" alt="" src="assets/images/poster-vr-testbed-attack.jpg"></span>
+        <div>
         <p class="kicker">Machine learning &middot; IDS</p>
         <h3>Telemetry-Driven XR Intrusion Detection</h3>
         <p>Built a telemetry pipeline and compared four unsupervised detectors; Isolation Forest reached 97.35–99.01% F1 across four offline GPU-attack datasets.</p>
         <span class="card-link">Read case study &rarr;</span>
+      </div>
       </a>
-      <a class="work-card reveal" href="projects/ai-research-assistant.html">
+      <a class="work-card" href="projects/ai-research-assistant.html">
+        <span class="cover"><img loading="lazy" class="report" alt="" src="assets/images/report-cover.webp"></span>
+        <div>
         <p class="kicker">Personal project &middot; Built on Claude Code</p>
         <h3>AI Research Assistant</h3>
         <p>Built a Claude Code research workflow that traces citations to fetched sources and separates drafting from citation review.</p>
         <span class="card-link">Read case study &rarr;</span>
+      </div>
       </a>
     </div>
-    <details class="additional-work">
+    <div class="project-tabs" aria-label="Featured work">
+  <button data-number="0" aria-label="Applied Mixed-Reality Platform Engineering">01</button>
+  <button data-number="1" aria-label="Telemetry-Driven XR Intrusion Detection">02</button>
+  <button data-number="2" aria-label="AI Research Assistant">03</button>
+</div>
+<details class="additional-work">
       <summary>More research projects <span class="status-label">5 case studies</span></summary>
       <div class="work-grid">
       <a class="work-card" href="projects/phd-story.html">
@@ -129,27 +157,37 @@
     <p class="eyebrow">How I work</p>
     <h2 class="section-title">Research questions. Working systems. Tested defences.</h2>
     <p class="section-lede">I build environments to investigate a problem, reproduce failures under controlled conditions, and use the evidence to guide practical defences.</p>
-    <div class="cycle reveal">
-      <div class="cycle-step"><div class="step-name">Research</div><div class="step-sub">Understand</div></div>
-      <div class="cycle-step"><div class="step-name">Build</div><div class="step-sub">Create</div></div>
-      <div class="cycle-step"><div class="step-name">Break</div><div class="step-sub">Test</div></div>
-      <div class="cycle-step"><div class="step-name">Measure</div><div class="step-sub">Observe</div></div>
-      <div class="cycle-step"><div class="step-name">Secure</div><div class="step-sub">Defend</div></div>
+    <div class="cycle">
+      <div class="cycle-step"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m21 21-4.34-4.34"/><circle cx="11" cy="11" r="8"/></svg><div class="step-name">Research</div><div class="step-sub">Understand</div></div>
+      <div class="cycle-step"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"/><path d="m3.3 7 8.7 5 8.7-5"/><path d="M12 22V12"/></svg><div class="step-name">Build</div><div class="step-sub">Create</div></div>
+      <div class="cycle-step"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m19 5 3-3"/><path d="m2 22 3-3"/><path d="M6.3 20.3a2.4 2.4 0 0 0 3.4 0L12 18l-6-6-2.3 2.3a2.4 2.4 0 0 0 0 3.4Z"/><path d="M7.5 13.5 10 11"/><path d="M10.5 16.5 13 14"/><path d="m12 6 6 6 2.3-2.3a2.4 2.4 0 0 0 0-3.4l-2.6-2.6a2.4 2.4 0 0 0-3.4 0Z"/></svg><div class="step-name">Break</div><div class="step-sub">Test</div></div>
+      <div class="cycle-step"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 16v5"/><path d="M16 14v7"/><path d="M20 10v11"/><path d="m22 3-8.646 8.646a.5.5 0 0 1-.708 0L9.354 8.354a.5.5 0 0 0-.707 0L2 15"/><path d="M4 18v3"/><path d="M8 14v7"/></svg><div class="step-name">Measure</div><div class="step-sub">Observe</div></div>
+      <div class="cycle-step"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></svg><div class="step-name">Secure</div><div class="step-sub">Defend</div></div>
     </div>
+
+    <p class="eyebrow">Research results</p>
+    <ul class="evidence">
+    <li><span class="num"><span class="accent">580,065</span></span><span class="label">Normal training examples</span></li>
+    <li><span class="num">5</span><span class="label">Selected telemetry features</span></li>
+    <li><span class="num is-long">97.35&ndash;99.01%</span><span class="label">F1 across four offline attack datasets</span></li>
+    <li><span class="num">0&ndash;2&nbsp;s</span><span class="label">Offline detection latency</span></li>
+    <li><span class="num">48</span><span class="label">Study participants</span></li>
+  </ul>
+  <p class="evidence-note">Model figures are from offline evaluation on four GPU-attack datasets. In the separate 48-participant study, the warning appeared a mean of 25.98&nbsp;s after attack onset. <a href="projects/intrusion-detection.html#evaluation">View evaluation details</a>.</p>
 
     <p class="eyebrow">Experience</p>
     <div class="timeline">
-      <div class="timeline-item reveal">
+      <div class="timeline-item">
         <p class="when">2024 &ndash; 2026</p>
         <h3>XR Solutions Developer / KTP Associate &middot; Gener8 Spaces Ltd &amp; Edge Hill University</h3>
         <p>Lead researcher-engineer on a 32-month Innovate UK Knowledge Transfer Partnership, developing the Gener8XR mixed-reality platform.</p>
       </div>
-      <div class="timeline-item reveal">
+      <div class="timeline-item">
         <p class="when">2023 &ndash; 2024</p>
         <h3>XR Software Developer, Cyber Security of XR &middot; University of Greenwich</h3>
         <p>Horizon Europe SUN project: real-time ML-based threat detection for XR. Worked with the research team to integrate the XR security monitoring tool into the project&rsquo;s demonstrators.</p>
       </div>
-      <div class="timeline-item reveal">
+      <div class="timeline-item">
         <p class="when">2019 &ndash; 2025</p>
         <h3>PhD Researcher, VR/XR Security &amp; Intrusion Detection &middot; University of Greenwich</h3>
         <p>Doctoral research combining controlled attack simulation, telemetry engineering and unsupervised anomaly detection. <a href="projects/phd-story.html">Read the full PhD story, or listen to the audio overview &rarr;</a></p>
@@ -162,14 +200,16 @@
   <div class="page">
     <p class="eyebrow">About</p>
     <h2 class="section-title">Researcher. Engineer. Builder.</h2>
-    <div class="about-grid">
-      <div class="about-copy reveal">
+    <p class="roles"><span class="name">DR&nbsp;BLESSING&nbsp;ODELEYE</span><span class="sep">&middot;</span> XR&nbsp;Software&nbsp;Engineer&nbsp;<span class="sep">&middot;</span> Applied&nbsp;Cybersecurity&nbsp;Researcher&nbsp;<span class="sep">&middot;</span> Technical&nbsp;Project&nbsp;Delivery</p>
+    <p class="lede">I develop XR systems using Unity and C#, with experience in spatial interfaces, object interaction and shared immersive experiences. My doctoral research explores cybersecurity in virtual reality, combining telemetry-based detection with human-centred evaluation.</p>
+      <div class="about-grid">
+      <div class="about-copy">
         <p>I work across cybersecurity research and immersive systems engineering. My background spans computer forensics, cybersecurity, XR development, experimental research, machine learning and applied platform engineering.</p>
         <p>My PhD focused on understanding cybersecurity threats in virtual reality environments, but my broader interest is in complex systems where software behaviour, human experience and security intersect.</p>
         <p>I like moving between research questions and working systems. I usually build the environment a problem needs, measure how the system behaves in it, and turn what I find into practical engineering solutions.</p>
         <p><strong>Education:</strong> PhD, Computing and Information Systems, University of Greenwich (2019&ndash;2025) &middot; MSc, Computer Forensics and Cyber Security (Distinction), University of Greenwich (2017&ndash;2018) &middot; BSc, Computer Science, Ekiti State University, Nigeria (2016).</p>
       </div>
-      <div class="about-side reveal">
+      <div class="about-side">
         <h3>Capabilities</h3>
         <ul class="award-list">
           <li><span>XR development</span>Unity, C#, Meta XR SDK and OpenXR</li>
@@ -193,14 +233,14 @@
 
 <section id="contact">
   <div class="page">
-    <div class="contact-block reveal">
+    <div class="contact-block">
       <p class="eyebrow">Contact</p>
       <h2 class="section-title">Let's build something interesting.</h2>
       <p class="contact-intro">Interested in discussing XR development, applied cybersecurity or research engineering? Get in touch to talk about roles, collaborations and practical research challenges.</p>
       <div class="ctas">
-        <a class="btn btn-primary" href="mailto:blessingodeleye@gmail.com">Email me</a>
-        <a class="btn btn-secondary" href="https://www.linkedin.com/in/blessingodeleye" target="_blank" rel="noopener">LinkedIn</a>
-        <a class="btn btn-secondary" href="https://github.com/BleOdel" target="_blank" rel="noopener">GitHub</a>
+        <a class="cta primary" href="mailto:blessingodeleye@gmail.com">Email me</a>
+        <a class="cta secondary" href="https://www.linkedin.com/in/blessingodeleye" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="cta secondary" href="https://github.com/BleOdel" target="_blank" rel="noopener">GitHub</a>
       </div>
       <p class="contact-priorities">Priority areas: XR Software Engineering &middot; Applied Security &middot; XR Security &middot; Research Engineering &middot; Secure Systems &middot; Immersive Technologies &middot; Cyber-Physical Security</p>
     </div>
@@ -209,6 +249,7 @@
 </main>
 
 <footer class="site-footer">
+  <a class="up" href="#top">Back to top <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 7-7 7 7"/><path d="M12 19V5"/></svg></a>
   <span>&copy; 2026 Blessing Odeleye</span>
   <div class="footer-links">
     <a href="https://github.com/BleOdel" target="_blank" rel="noopener">GitHub</a>
@@ -217,8 +258,5 @@
   </div>
 </footer>
 
-<script src="script.js"></script>
-<script src="galaxy.js"></script>
 </body>
 </html>
-

@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="en-GB">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -7,25 +7,23 @@
 <meta name="description" content="A systematic taxonomy of cybersecurity challenges in virtual reality environments, published in Computers & Security.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;450;500;550;600;650;700;750;800&amp;family=IBM+Plex+Mono:wght@400;500;600&amp;family=Newsreader:ital,opsz,wght@0,60,400;1,60,400&amp;display=swap">
+<link rel="icon" type="image/svg+xml" href="../assets/images/mark.svg">
 <link rel="stylesheet" href="../styles.css">
-<noscript><style>/* Scroll-reveal is JS-driven; without JS the content must still be visible. */
-.reveal{opacity:1 !important; transform:none !important;}</style></noscript>
+<link rel="stylesheet" href="../projects.css">
+<noscript><style>@media(max-width:690px){.topbar{position:relative;flex-wrap:wrap}.topbar .nav-toggle{display:none}.topbar .navlinks{display:flex;width:100%;justify-content:space-between}}</style></noscript>
+<script src="../script.js" defer></script>
 </head>
-<body>
-
-<nav class="topbar">
-  <a class="mark" href="../index.html"><span class="dot"></span>DR BLESSING ODELEYE</a>
-  <button class="nav-toggle" data-nav-toggle aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle navigation">☰</button>
-  <div class="navlinks" id="primary-nav" data-nav-menu>
-    <a href="../index.html#work">Work</a>
-    <a href="../index.html#research">Research</a>
-    <a href="../index.html#about">About</a>
-    <a href="../index.html#contact">Contact</a>
-  </div>
+<body id="top" class="case">
+<a class="skip" href="#content">Skip to content</a>
+<nav class="topbar" aria-label="Main">
+  <a href="../index.html#top" class="mark"><b aria-hidden="true"><i></i><i></i><i></i></b>Dr Blessing Odeleye</a>
+  <button type="button" class="nav-toggle" aria-controls="primary-nav" aria-label="Toggle navigation" aria-expanded="false"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16"/><path d="M4 12h16"/><path d="M4 19h16"/></svg></button>
+  <div class="navlinks" id="primary-nav"><a href="../index.html#work">Work</a><a href="../index.html#research">Research</a><a href="../index.html#about">About</a><a href="../index.html#contact">Contact <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></div>
 </nav>
 
-<main>
+<main id="content">
+
 <section class="project-hero">
   <div class="page">
     <a class="back-link" href="../index.html#work">&larr; All work</a>
@@ -40,19 +38,17 @@
   </div>
 </section>
 
-<!-- MEDIA: no footage needed here — the brief presents this taxonomy as an interactive/animated research artefact rather than video (creative brief §06); the architecture figure and taxonomy map below fill that role -->
-
 <section class="project-section">
   <div class="page">
     <h2>The problem</h2>
     <p>Although virtual reality is not a new technology, its adoption across sectors beyond entertainment has outpaced the security research community's attention to the new cyber threats it introduces. VR's variety of system components presents an extensive attack surface, while its emphasis on immersion and presence means an attack can target the user directly, yet a head-mounted display prevents the user from observing that attack's impact on their immediate physical environment.</p>
     <figure class="paper-figure">
-      <img src="../assets/images/vr-environment-components.webp"
+      <a class="enlarge" href="../assets/images/vr-environment-components.webp" target="_blank" rel="noopener"><img src="../assets/images/vr-environment-components.webp"
            srcset="../assets/images/vr-environment-components-900.webp 900w,
                    ../assets/images/vr-environment-components.webp 1800w"
            sizes="(min-width:1280px) 1168px, 92vw"
            alt="Diagram of a typical VR environment. A user in a real-world room wears a head-mounted display and holds controllers. Input devices (spatial audio, haptic feedback, sensors and trackers) feed a computer or VR engine containing the virtual world generator, GPU, CPU, RAM, network, database and USB ports. A rendering processor drives visual, haptic and audio renderers, whose output produces the virtual reality world, shown as hexagonal panels of surgery, design, a gallery, retail, a meeting, driving and physiotherapy."
-           width="1800" height="1331" loading="lazy" decoding="async">
+           width="1800" height="1331" loading="lazy" decoding="async"><span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" x2="16.65" y1="21" y2="16.65"/><line x1="11" x2="11" y1="8" y2="14"/><line x1="8" x2="14" y1="11" y2="11"/></svg> Full-size figure</span></a>
       <figcaption>Every block here is a component an attacker can reach: the tracker feeding pose data, the GPU rendering the frame, the network carrying a shared session. The headset is what makes this different from an ordinary desktop attack surface, because it also removes the user's view of the room they are standing in.
         <span class="src">Figure from Odeleye et al., <em>Computers &amp; Security</em> (2023).</span>
       </figcaption>
@@ -62,28 +58,28 @@
 
 <section class="project-section">
   <div class="page">
-    <h2>The taxonomy</h2>
+    <h2 id="taxonomy-map">The taxonomy</h2>
     <p>The taxonomy answers four questions about any VR cyber threat. The answers compose: one attack is described by where it lands on all four at once, which is what lets you compare attacks that otherwise have nothing in common.</p>
-    <div class="taxonomy-map reveal">
-      <div class="tx-branch tx-exploit">
+    <div class="taxonomy-map">
+      <div class="tx-branch tx-exploit"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7V5a2 2 0 0 1 2-2h2"/><path d="M17 3h2a2 2 0 0 1 2 2v2"/><path d="M21 17v2a2 2 0 0 1-2 2h-2"/><path d="M7 21H5a2 2 0 0 1-2-2v-2"/></svg>
         <h3>Exploit</h3>
         <p class="tx-q">What is targeted</p>
         <div class="tx-group"><span>System parameters</span><ul><li>Network</li><li>Display</li><li>Audio</li><li>Sensors</li></ul></div>
         <div class="tx-group"><span>Human sensory stimulus</span><ul><li>Visual</li><li>Aural</li><li>Haptic</li><li>Olfactory</li></ul></div>
       </div>
-      <div class="tx-branch tx-breach">
+      <div class="tx-branch tx-breach"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="M12 8v4"/><path d="M12 16h.01"/></svg>
         <h3>Breach</h3>
         <p class="tx-q">Which security property is broken</p>
         <div class="tx-group"><span>Security property</span><ul><li>Confidentiality</li><li>Integrity</li><li>Availability</li></ul></div>
       </div>
-      <div class="tx-branch tx-impact">
+      <div class="tx-branch tx-impact"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 6c.6.5 1.2 1 2.5 1C7 7 7 5 9.5 5c2.6 0 2.4 2 5 2 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1"/><path d="M2 12c.6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 2.6 0 2.4 2 5 2 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1"/><path d="M2 18c.6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 2.6 0 2.4 2 5 2 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1"/></svg>
         <h3>Impact</h3>
         <p class="tx-q">What it does to the VR experience</p>
         <div class="tx-group"><span>Interaction</span><ul><li>Navigation</li><li>Selection</li><li>Manipulation</li></ul></div>
         <div class="tx-group"><span>Immersion</span><ul><li>Engagement</li><li>Engrossment</li><li>Total immersion</li></ul></div>
         <div class="tx-group"><span>Presence</span><ul><li>Physical</li><li>Social</li></ul></div>
       </div>
-      <div class="tx-branch tx-intent">
+      <div class="tx-branch tx-intent"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg>
         <h3>Intent</h3>
         <p class="tx-q">What damage is meant</p>
         <div class="tx-group"><span>Physical</span><ul><li>Injury</li><li>Discomfort</li></ul></div>
@@ -111,6 +107,7 @@
 </main>
 
 <footer class="site-footer">
+  <a class="up" href="#top">Back to top <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 7-7 7 7"/><path d="M12 19V5"/></svg></a>
   <span>&copy; 2026 Blessing Odeleye</span>
   <div class="footer-links">
     <a href="https://github.com/BleOdel" target="_blank" rel="noopener">GitHub</a>
@@ -119,7 +116,5 @@
   </div>
 </footer>
 
-<script src="../script.js"></script>
 </body>
 </html>
-

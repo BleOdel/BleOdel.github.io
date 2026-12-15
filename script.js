@@ -111,3 +111,19 @@ function setupPortfolio(){
  document.body.classList.add('interactive');
 
 }
+
+// With scripting disabled the project examples stay visible.
+for (const button of document.querySelectorAll('#toolkit .action')) {
+  const example = document.getElementById(button.getAttribute('aria-controls'));
+  const area = button.closest('.area').querySelector('h3').textContent;
+  const label = button.querySelector('span');
+  function setExpanded(expanded) {
+    example.hidden = !expanded;
+    label.textContent = expanded ? 'Hide example' : 'See example';
+    button.setAttribute('aria-label', label.textContent + ' for ' + area);
+    button.setAttribute('aria-expanded', String(expanded));
+  }
+  setExpanded(false);
+  button.hidden = false;
+  button.addEventListener('click', () => setExpanded(example.hidden));
+}
